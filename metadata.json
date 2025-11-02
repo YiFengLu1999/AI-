@@ -1,0 +1,5 @@
+{
+  "name": "AI 中医诊疗助手",
+  "description": "一个基于AI的中医助手，用户可以输入病情描述，AI将根据中医理论提供病情解析、治疗建议和思考过程。",
+  "requestFramePermissions": []
+}
